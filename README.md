@@ -59,6 +59,11 @@ assets/
     favicon.svg          — favicon (dark tile)
     zeta-logo.svg       — Zeta sub-brand LZ mark (deep black base + bright teal + coral cursor)
     zeta-icon.ico       — Zeta icon (16/32/48/64/128/256 multi-size)
+  character/
+    marks/              — Character costume overlay marks (SVG + 1024 px transparent PNG)
+      origin-frame-on-dark.svg   — Origin Frame, light frame for dark hair/clips
+      origin-frame-on-light.svg  — Origin Frame, ink frame for light badges
+      zeta-lz-pendant.svg        — Zeta LZ rounded pendant tile
   wallpaper/             — wallpaper source files (SVG)
     origin-deep.svg      — default dark wallpaper (Origin Deep)
     origin-glass.svg     — dark glass alternative (Origin Glass)
@@ -124,6 +129,24 @@ mark (such as the GLM desktop CLI / Desktop).
 
 Source files live in `assets/logo/`, kept in sync with the site's
 `public/assets/zeta-logo.*` and `zeta-logo.ico`.
+
+## Character Overlay Marks
+
+Character artwork carries two official marks as costume details. AI-generated
+logos are provisional placeholders and must be redrawn or replaced with these
+assets (`assets/character/marks/`; matching 1024×1024 transparent PNGs are
+provided for tracing and compositing, with the SVG as the authoritative
+geometry):
+
+- **Hair clip — Origin Frame:** `origin-frame-on-dark.svg` (light `#E9EFF0`
+  frame on teal hair/dark clips) or `origin-frame-on-light.svg` (deep ink
+  `#0E1417` frame on light badges); teal corner `#20B8B0`, coral endpoint
+  `#F36F5D`.
+- **Chest pendant/badge — Zeta LZ:** `zeta-lz-pendant.svg` (rounded deep ink
+  `#0E1417` tile, bright teal `#2AC9C1` LZ strokes, coral `#F36F5D` cursor).
+
+Chinese labels, palette captions, and logo marks are added manually in post;
+image models must not be trusted to render text or brand marks.
 
 ## Exporting Wallpapers
 
@@ -191,6 +214,11 @@ assets/
     favicon.svg          — 站点图标（深色底）
     zeta-logo.svg       — Zeta 子品牌 LZ 标识 (深黑底 + 亮青绿 + 珊瑚光标)
     zeta-icon.ico       — Zeta 图标 (16/32/48/64/128/256 多尺寸)
+  character/
+    marks/              — 角色服装标识叠加素材 (SVG + 1024px 透明 PNG)
+      origin-frame-on-dark.svg   — Origin Frame，深色发卡/深色表面用浅框
+      origin-frame-on-light.svg  — Origin Frame，浅色徽章/底面用深框
+      zeta-lz-pendant.svg        — Zeta LZ 圆角挂件标识
   wallpaper/             — 壁纸源文件 (SVG)
     origin-deep.svg      — 默认深色壁纸（Origin Deep）
     origin-glass.svg     — 深色玻璃备选（Origin Glass）
@@ -273,6 +301,15 @@ Zeta 是 Linxira 旗下终端编码代理。其 LZ 双字母标识（L = Linxira
 | `zeta-icon.ico` | Zeta 图标 | 16/32/48/64/128/256 多尺寸，用于 favicon 与桌面图标 |
 
 源文件位于 `assets/logo/`，与站点 `public/assets/zeta-logo.*` 及 `zeta-logo.ico` 保持一致。
+
+### 角色标识叠加素材
+
+角色立绘上的两处官方标识统一使用 `assets/character/marks/` 下的资产；AI 生成图中的发夹与挂件标识只是临时占位，必须按官方几何手工描改或用透明 PNG 叠加（SVG 为几何与色值的唯一真源）：
+
+- **发卡 — Origin Frame**：深色头发/深色发卡用 `origin-frame-on-dark.svg`（浅框 `#E9EFF0`）；浅色徽章/底面用 `origin-frame-on-light.svg`（深墨框 `#0E1417`）；原点角 `#20B8B0`、测量端点 `#F36F5D`。
+- **胸前挂件/徽章 — Zeta LZ**：`zeta-lz-pendant.svg`（圆角深墨底 `#0E1417`、亮青绿 LZ `#2AC9C1`、珊瑚光标 `#F36F5D`）。
+
+同名 `.png` 为 1024×1024 透明底导出，用于数位屏描改与直接叠加；中文标签、色卡文字与品牌标识一律后期手动排版，不交给模型生成。
 
 ### 导出壁纸
 

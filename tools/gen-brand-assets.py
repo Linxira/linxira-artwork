@@ -13,6 +13,9 @@
   assets/logo/favicon.svg            图标（深底圆角方块 + 标）
   assets/logo/linxira-icon.svg       同 favicon（打包 icon）
   assets/logo/linxira-logo.svg       横排组合（标 + 字标，通用 Linux 字体族）
+  assets/character/marks/origin-frame-on-dark.svg   角色深色表面用 Origin Frame（浅框）
+  assets/character/marks/origin-frame-on-light.svg  角色浅色表面用 Origin Frame（深框）
+  assets/character/marks/zeta-lz-pendant.svg        角色挂件用 Zeta LZ（圆角深墨底）
   usr/share/linxira/linxira-logo.svg  同组合（系统路径契约）
   usr/share/linxira/linxira-icon.svg  同图标（系统路径契约）
   assets/ascii/logo-ascii.txt        字符画（24×12，Narrow 字符）
@@ -57,6 +60,20 @@ def tile(rounded: int = 96) -> str:
             + "  <g transform=\"translate(51.2 51.2) scale(0.8)\">\n"
             + "\n".join("  " + line for line in mark(("#E9EFF0", "#2AC9C1", CORAL)).splitlines())
             + "\n  </g>")
+
+
+def zeta_pendant() -> str:
+    """角色挂件：圆角深墨底 + LZ 双字母 + 珊瑚光标，几何来自 assets/logo/zeta-logo.svg。"""
+    return (
+        '  <rect width="512" height="512" rx="96" fill="#0E1417"/>\n'
+        '  <g transform="translate(51.2 51.2) scale(0.8)">\n'
+        '    <g fill="none" stroke="#2AC9C1" stroke-width="52" stroke-linecap="square">\n'
+        '      <path d="M96 96V416H240" stroke-linejoin="miter"/>\n'
+        '      <path d="M288 96H432L288 416H432" stroke-linejoin="bevel"/>\n'
+        '    </g>\n'
+        '    <rect x="464" y="392" width="48" height="48" fill="#F36F5D"/>\n'
+        '  </g>'
+    )
 
 
 def lockup(ink: str = INK) -> str:
@@ -245,6 +262,13 @@ def main() -> int:
                                                  + lockup(LIGHT) + "\n</svg>\n"),
         "assets/logo/favicon.svg": svg("Linxira icon", tile()),
         "assets/logo/linxira-icon.svg": svg("Linxira icon", tile()),
+        # 角色立绘/三视图的手工叠加标识：发卡（Origin Frame）与胸前挂件（Zeta LZ）。
+        "assets/character/marks/origin-frame-on-dark.svg": svg(
+            "Linxira Origin Frame mark for character dark surfaces", mark((LIGHT, TEAL, CORAL))),
+        "assets/character/marks/origin-frame-on-light.svg": svg(
+            "Linxira Origin Frame mark for character light surfaces", mark((INK, TEAL, CORAL))),
+        "assets/character/marks/zeta-lz-pendant.svg": svg(
+            "Zeta LZ pendant mark", zeta_pendant()),
         "assets/logo/linxira-logo.svg": ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 512" '
                                          'width="1024" height="512" role="img" aria-label="Linxira logo">\n'
                                          + lockup() + "\n</svg>\n"),

@@ -14,6 +14,7 @@
 
 ```
 assets/logo/        品牌 Logo 源文件 (SVG) 及 Zeta LZ 标识
+assets/character/marks/  角色发卡/挂件官方标识叠加素材 (SVG + 透明 PNG)
 assets/wallpaper/   壁纸源文件 (SVG: Origin Deep / Origin Glass / Origin Light)
 assets/welcome/     欢迎横幅 (SVG)
 assets/ascii/       终端 ASCII 美术
@@ -30,6 +31,9 @@ TRADEMARKS.md       商标政策(英文 + 中文)
 
 ```sh
 test -f assets/ascii/linxira-logo-braille60.ansi
+test -f assets/character/marks/origin-frame-on-dark.svg
+test -f assets/character/marks/origin-frame-on-light.svg
+test -f assets/character/marks/zeta-lz-pendant.svg
 test -f usr/share/linxira/linxira-logo.svg
 test -f TRADEMARKS.md
 test -f assets/plymouth/linxira-plymouth-theme/watermark.png

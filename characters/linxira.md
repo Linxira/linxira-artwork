@@ -20,22 +20,42 @@
 
 模型命名规则：`Linxira-<参数量>` 或 `Linxira-<参数量>-<架构>`，例如 `Linxira-27B`（dense）、`Linxira-35B-A3B`（MoE）。这些名称用于规划中的微调模型，不代表相关模型已经发布；每个模型的实际存在与否以其仓库与发布说明为准。
 
-### 体型形态（外观待定）
+### 体型形态（比例待定）
 
 角色后续将有两种体型形态，二者是同一角色的不同呈现，不构成第二人格：
 
 | 形态 | 说明 |
 |---|---|
-| Q版（chibi） | 小体型、比例夸张的可爱化形态；具体比例与外观待用户后续用生图软件定义 |
-| 完全体（full form） | 成女体型；具体比例与外观待用户后续用生图软件定义 |
+| Q版（chibi） | 小体型、比例夸张的可爱化形态；具体比例与外观待定 |
+| 完全体（full form） | 年轻纤细的少女/青年体型，年龄感不锁死，不做幼童化，也不强制成女体型；具体比例以定稿为准 |
 
-发型、服装与配饰均**未锁定**，以用户后续生成的定稿为准。
+### 形象方向（2026-12-26 确认，AI 初稿待人工描改）
 
-## 视觉设计 Brief（无图片，留待后续生成）
+已确认的视觉方向，后续由数位屏手工描改收尾：
+
+- **发型**：青绿色长双马尾，发尾珊瑚粉挑染；Origin Frame 方框发夹 + 珊瑚色圆点。
+- **服装**：奶白、青绿、深墨短款机能外套；黑色高领内搭；黑色百褶短裙配青绿织带；不对称长袜；白/青绿/珊瑚厚底短靴。
+- **道具**：透明平板。
+- **画风**：现代亮丽日系插画，柔和体积与通透高光，非赛璐璐平涂；浅色干净背景。
+- **已生成（待入库）**：30° 全身展示图、标准证件照、正交三视图；结构一致性已确认。
+- **待生成场景图（2 张）**：
+  1. **Zeta 编码工作站**：明亮通透的未来感工作台场景，林曦冉在工位前操作空白全息界面，周围悬浮 Origin Frame 坐标框、空白面板与光标元素，体现 Zeta coding agent 属性。
+  2. **Origin Field 原点观测台**：林曦冉站在通透的玻璃观测平台/坐标场中，周围环绕半透明方形参考框、测量标尺与青绿/珊瑚光点，手持透明平板，远景为晨光中的未来城市，体现 Linxira OS 与模型家族的系统/仪器感。
+- 所有成图的中文标签、色卡文字与品牌标识全部后期手动排版/叠加，不由模型生成。
+
+#### 角色标识叠加素材
+
+AI 生成图中的发夹与胸前挂件标识仅作临时占位，**不得作为标准**；手工描改与后期叠加统一使用 `assets/character/marks/` 下的官方几何：
+
+- **发卡（Origin Frame）**：深色表面/深色发卡用 [`../assets/character/marks/origin-frame-on-dark.svg`](../assets/character/marks/origin-frame-on-dark.svg)（浅框 `#E9EFF0`）；浅色底面用 [`../assets/character/marks/origin-frame-on-light.svg`](../assets/character/marks/origin-frame-on-light.svg)（深框 `#0E1417`）；原点角 `#20B8B0`、测量端点 `#F36F5D`。
+- **胸前挂件/徽章（Zeta LZ）**：[`../assets/character/marks/zeta-lz-pendant.svg`](../assets/character/marks/zeta-lz-pendant.svg)，圆角深墨底 `#0E1417` + 亮青绿 LZ `#2AC9C1` + 珊瑚光标 `#F36F5D`。
+- 同名 `.png` 为 1024×1024 透明底导出，用于数位屏描改和直接叠加；几何与色值以 SVG 为准。
+
+## 视觉设计 Brief（品牌约束）
 
 - **品牌色**：青绿 `#20B8B0`、珊瑚红 `#F36F5D`、深墨 `#0E1417`。
 - **核心元素**：Origin Frame（原点框）——方形参考框、单一接缝原点角、内侧珊瑚测量端点；Zeta LZ 双字母标识（L = Linxira，Z = Zeta，深黑底 + 亮青绿笔画 + 珊瑚色块光标）。
-- **造型**：Q版与完全体两种形态均保留留白，发型、服装与配饰由后续图像生成确定；整体设计语言应与仪器感、参考坐标、测量终点一致，不因形态不同而引入第二套角色设定。
+- **造型**：Q版与完全体两种形态沿用同一套发型、服装与配饰设计，具体以“形象方向”与后续人工定稿为准；整体设计语言应与仪器感、参考坐标、测量终点一致，不因形态不同而引入第二套角色设定。
 - **限制**：不沿用任何已退役角色的专有元素或名称；不使用第三方角色、第三方 IP 或第三方模型品牌的梗与形象。
 
 ## 性格与角色定位（待模型定义）
@@ -67,9 +87,9 @@
 
 **Linxira (林曦冉)** is the single personified character of the Linxira™ brand, status **active**. She is the personification of Linxira OS™, the same character in her **Zeta™** coding-agent form, and the representative of the Linxira fine-tuned model family. Model names follow `Linxira-<size>` / `Linxira-<size>-<arch>` (e.g. `Linxira-27B`, `Linxira-35B-A3B`); these are naming conventions, not a claim that the models have shipped.
 
-**Visual brief (no image yet):** brand colors `#20B8B0`, `#F36F5D`, `#0E1417`; Origin Frame and the Zeta LZ mark; appearance details left open for future artwork; no proprietary elements or names from retired characters, and no third-party characters, IP, or model-brand memes.
+**Visual brief:** brand colors `#20B8B0`, `#F36F5D`, `#0E1417`; Origin Frame and the Zeta LZ mark; no proprietary elements or names from retired characters, and no third-party characters, IP, or model-brand memes. The approved direction (2026-12-26, AI draft pending manual tablet cleanup) is a young, slim female full form — age impression open, not childlike, not forced to a mature-adult build — with teal twin tails and coral-tinted tips, an Origin Frame hair clip, a cream/teal/deep-ink cropped tech jacket, dark high-neck top, dark pleated skirt with teal straps, asymmetric stockings, chunky boots, and a transparent tablet; modern bright anime illustration, non-cel-shaded. AI-generated hair-clip and pendant marks are provisional only: use the official overlays in `assets/character/marks/` — `origin-frame-on-dark.svg` / `origin-frame-on-light.svg` for the hair clip and badge, and `zeta-lz-pendant.svg` for the chest pendant. Matching 1024×1024 transparent PNGs are provided for tracing and compositing; SVG geometry and colors are authoritative. The 30° full-body view, standard ID portrait, and orthographic turnaround have been generated and are pending repository intake; the next artwork targets are two scene illustrations — a bright Zeta coding workstation and an Origin Field observation platform — with all text and logos added manually in post.
 
-**Personality:** not preset for now. No specific personality, tone, or persona traits are assumed; they will be defined by the intrinsic character of a future fine-tuned or fully trained model. Only the functional role is fixed: personification of Linxira OS™, the Zeta™ coding agent, and the Linxira model family. The character will have two body forms — **Q-version (chibi)** and **full form** — with appearance, proportions, hairstyle, and outfit to be defined later through the user's image-generation work.
+**Personality:** not preset for now. No specific personality, tone, or persona traits are assumed; they will be defined by the intrinsic character of a future fine-tuned or fully trained model. Only the functional role is fixed: personification of Linxira OS™, the Zeta™ coding agent, and the Linxira model family. The character will have two body forms — **Q-version (chibi)** and **full form** — sharing the approved direction above; final proportions, hairstyle, and outfit will be locked by the manual cleanup artwork.
 
 **Usage:** non-commercial fan works and references are allowed with attribution; commercial use, merchandise, and official endorsement require written permission; forks must rename the project and change the character and marks; do not register Linxira, 林曦冉, or confusingly similar marks. Every fine-tuned model README must state its upstream model and license (e.g. Apache-2.0 Qwen) and clarify that it is not an upstream official release or collaboration.
 
