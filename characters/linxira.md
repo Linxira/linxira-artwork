@@ -1,6 +1,6 @@
 # Linxira（林曦冉）角色人设
 
-> 状态：active（生效中）。文字设定；形象图待后续生成，本文件不包含图片。
+> 状态：active（生效中）。文字设定与图像索引；当前 V2 角色图与 V1 废稿存档均见本文件说明。
 > 本角色是 Linxira™ 品牌的唯一拟人角色，受 [`../TRADEMARKS.md`](../TRADEMARKS.md) 约束。
 
 ## 规范名与身份
@@ -26,19 +26,28 @@
 
 | 形态 | 说明 |
 |---|---|
-| Q版（chibi） | 小体型、比例夸张的可爱化形态；具体比例与外观待定 |
+| Q版（chibi） | 小体型、比例夸张的可爱化形态；已出现在 V2 三视图附带的 Q版参考中 |
 | 完全体（full form） | 年轻纤细的少女/青年体型，年龄感不锁死，不做幼童化，也不强制成女体型；具体比例以定稿为准 |
 
-### 形象方向（2026-12-26 确认，AI 初稿待人工描改）
+### V2 当前形象（2026-12-27 上线；细节仍待 AI 重绘与数位屏手绘描改）
 
-已确认的视觉方向，后续由数位屏手工描改收尾：
+已确认并上线的 V2 视觉方向：
 
-- **发型**：青绿色长双马尾，发尾珊瑚粉挑染；Origin Frame 方框发夹 + 珊瑚色圆点。
-- **服装**：奶白、青绿、深墨短款机能外套；黑色高领内搭；黑色百褶短裙配青绿织带；不对称长袜；白/青绿/珊瑚厚底短靴。
+- **发型**：蜜桃杏长狼尾发（主色 `#E9A081`，阴影 `#8F4E3E`，高光 `#FFD8B8`，发根/内层少量深墨茶 `#2A1D1E`）；**不要马尾或双马尾**；Origin Frame 方框发夹夹在侧刘海/耳侧发束，青绿原点角 + 珊瑚圆点。
+- **服装**：主色只保留奶白 `#F7F1E6` 与深墨 `#0E1417`；奶白短款机能外套、深墨高领内搭、深墨百褶短裙、不对称长袜与厚底短靴；另有深墨机能长裤造型变体。去掉青绿拼色与多余色块。
+- **产品色位置**：青绿 `#20B8B0` 与珊瑚红 `#F36F5D` 只用于眼睛高光、Origin Frame 发夹、胸前挂件、拉链头、透明平板边框/细线、鞋底等小面积细节（约 10% 以内）。
 - **道具**：透明平板。
 - **画风**：现代亮丽日系插画，柔和体积与通透高光，非赛璐璐平涂；浅色干净背景。
-- **已上线官网**：30° 全身展示图、标准证件照、正交三视图与 2 张场景图已发布在官网角色档案页；图像存放于 `Linxira-OS.github.io/public/assets/characters/linxira/`。细节仍会在后续的 AI 重绘以及数位屏手绘描改中解决。
+- **视觉气质参考（用户 2026-12-26 给出，不等于人格设定）**：娇 4 / 傲 3 / 邪恶 2 / 欢愉 1；对应暖桃色发与奶白外套、深墨高领/狼尾层次、少量珊瑚信号点与轻盈动态。
+- **上线位置**：V2 当前稿 6 张图已发布于官网角色档案页，源文件存于 `Linxira-OS.github.io/public/assets/characters/linxira/` 与本仓 `characters/linxira/v2/`。细节仍会在后续的 AI 重绘以及数位屏手绘描改中解决。
 - 所有成图的中文标签、色卡文字与品牌标识全部后期手动排版/叠加，不由模型生成。
+
+### V1 废稿存档与许可（CC BY-NC-SA 4.0）
+
+- V1 旧版 6 张图（青绿双马尾初稿）已弃用，归档于 `characters/linxira/archive/v1-deprecated/` 与 `Linxira-OS.github.io/public/assets/characters/linxira/archive/v1-deprecated/`。
+- 废稿统一采用 **CC BY-NC-SA 4.0**（署名—非商业—相同方式共享 4.0 国际）许可，详见 `characters/linxira/archive/v1-deprecated/LICENSE.txt`；官网 V1 存档页为 `/zh/characters/linxira/archive/v1/`（英文 `/en/...`）。
+- 许可仅覆盖项目可主张的插画著作权，不包含 Linxira、Linxira OS、Origin Frame、Zeta、Zeta LZ 或林曦冉名称、Logo 与商标；不得暗示官方背书。CC 授权公开发布后不可撤销。
+- **正式使用稿件**（V2 当前稿及后续正式稿）不适用 CC 协议，继续遵循本文件与 [`../TRADEMARKS.md`](../TRADEMARKS.md) 的 Linxira 自有协议。
 
 #### 角色标识叠加素材
 
@@ -84,7 +93,9 @@ AI 生成图中的发夹与胸前挂件标识仅作临时占位，**不得作为
 
 **Linxira (林曦冉)** is the single personified character of the Linxira™ brand, status **active**. She is the personification of Linxira OS™, the same character in her **Zeta™** coding-agent form, and the representative of the Linxira fine-tuned model family. Zeta has an approved Personal Agent roleplay mode for long-term interaction with Linxira; implementation details follow the Zeta repository and release notes. Model names follow `Linxira-<size>` / `Linxira-<size>-<arch>` (e.g. `Linxira-27B`, `Linxira-35B-A3B`); these are naming conventions, not a claim that the models have shipped.
 
-**Visual brief:** brand colors `#20B8B0`, `#F36F5D`, `#0E1417`; Origin Frame and the Zeta LZ mark; no proprietary elements or names from retired characters, and no third-party characters, IP, or model-brand memes. The approved direction (2026-12-26, AI draft pending manual tablet cleanup) is a young, slim female full form — age impression open, not childlike, not forced to a mature-adult build — with teal twin tails and coral-tinted tips, an Origin Frame hair clip, a cream/teal/deep-ink cropped tech jacket, dark high-neck top, dark pleated skirt with teal straps, asymmetric stockings, chunky boots, and a transparent tablet; modern bright anime illustration, non-cel-shaded. AI-generated hair-clip and pendant marks are provisional only: use the official overlays in `assets/character/marks/` — `origin-frame-on-dark.svg` / `origin-frame-on-light.svg` for the hair clip and badge, and `zeta-lz-pendant.svg` for the chest pendant. Matching 1024×1024 transparent PNGs are provided for tracing and compositing; SVG geometry and colors are authoritative. The 30° full-body view, standard ID portrait, orthographic turnaround, and two scene illustrations (Zeta Coding Workstation and Origin Field Observation Deck) are published on the official website character dossier, with image files stored in `Linxira-OS.github.io/public/assets/characters/linxira/`; details will be resolved through the later AI redraw and manual pen-display retouching, with all text and logos added manually in post.
+**Visual brief:** brand colors `#20B8B0`, `#F36F5D`, `#0E1417`; Origin Frame and the Zeta LZ mark; no proprietary elements or names from retired characters, and no third-party characters, IP, or model-brand memes. The current V2 direction (2026-12-27) is a young, slim female full form — age impression open, not childlike, not forced to a mature-adult build — with long peach-apricot wolf-cut hair (`#E9A081`, shadow `#8F4E3E`, highlight `#FFD8B8`, deep-ink tea inner `#2A1D1E`), no ponytail, an Origin Frame hair clip on the side bangs, a two-colour cream (`#F7F1E6`) and deep-ink (`#0E1417`) tech jacket, dark high-neck top, dark pleated skirt or techwear pants variant, asymmetric stockings, chunky boots, and a transparent tablet; brand teal `#20B8B0` and coral `#F36F5D` are reserved for small accessory/product accents (eyes, hair clip, pendant, zipper pulls, tablet edges, soles, about 10% or less); modern bright anime illustration, non-cel-shaded. Visual tone reference supplied by the user (not a final personality model): 娇 4 / 傲 3 / 邪恶 2 / 欢愉 1. AI-generated hair-clip and pendant marks are provisional only: use the official overlays in `assets/character/marks/` — `origin-frame-on-dark.svg` / `origin-frame-on-light.svg` for the hair clip and badge, and `zeta-lz-pendant.svg` for the chest pendant. Matching 1024×1024 transparent PNGs are provided for tracing and compositing; SVG geometry and colors are authoritative. V2 artwork is published on the official website character dossier and stored in `characters/linxira/v2/` plus `Linxira-OS.github.io/public/assets/characters/linxira/`; details will be resolved through the later AI redraw and manual pen-display retouching, with all text and logos added manually in post.
+
+**Deprecated drafts:** The retired V1 drafts (old teal twin-tail art) are archived in `characters/linxira/archive/v1-deprecated/` and on the website archive page under **CC BY-NC-SA 4.0** (`characters/linxira/archive/v1-deprecated/LICENSE.txt`). That licence covers only the artwork copyright and excludes Linxira names, logos and trademarks; V2 current and future official artwork remains under Linxira's own terms.
 
 **Personality:** not preset for now. No specific personality, tone, or persona traits are assumed; they will be defined by the intrinsic character of a future fine-tuned or fully trained model. Only the functional role is fixed: personification of Linxira OS™, the Zeta™ coding agent, and the Linxira model family. The character will have two body forms — **Q-version (chibi)** and **full form** — sharing the approved direction above; final proportions, hairstyle, and outfit will be locked by the manual cleanup artwork.
 

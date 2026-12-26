@@ -48,6 +48,18 @@ identity. For approved forks, redistributors, translations, events, or other
 uses, request written permission from the Linxira OS maintainers through the
 official organization: <https://github.com/Linxira>.
 
+## Deprecated Draft Artwork
+
+Deprecated character/artwork drafts that the Linxira OS Project explicitly marks
+as deprecated and archives (for example, `characters/linxira/archive/v1-deprecated/`)
+are licensed under **CC BY-NC-SA 4.0** with the notice and attribution in that
+archive's `LICENSE.txt`; the V1 archive is mirrored on the official website.
+That licence applies only to the artwork copyright the Project can claim and
+does not license or waive the Linxira names, logos, or trademarks in this
+policy. Official, in-use artwork and all brand marks remain under the terms
+above. CC BY-NC-SA 4.0 is irrevocable once published; do not mark an artwork
+as a deprecated draft unless it is permanently retired from official use.
+
 ## Third-Party Rights
 
 Source code, fonts, upstream logos, and other third-party material remain under
