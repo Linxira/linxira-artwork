@@ -15,6 +15,26 @@ this notice claims rights through use only and asserts no registration in any
 jurisdiction. This notice also does not claim ownership of third-party software
 or artwork that may be distributed with Linxira OS.
 
+## Asset Layers: Character Artwork vs Brand Marks
+
+Current character artwork (the expressive character appearance, illustrations,
+scenes and clean main promotional sheet) is subject to copyright terms in
+[`characters/linxira/LICENSE.md`](characters/linxira/LICENSE.md), a project-private
+noncommercial fan-use policy. Brand marks, logos, wordmarks, icons, wallpapers,
+system branding and product identifiers remain governed by this file and are
+**not** licensed by the character artwork policy.
+
+The clean, no-logo character sheet
+(`characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`, V2-08) is the
+primary promotional image. Public-facing pages show clean no-logo artwork only;
+marked source images stay in the source repository. Logos and product
+identifiers are separate layout layers: they are not required to appear on the
+character appearance, and logo placement inside artwork is not a condition of
+the character-artwork grant. Hair clip, chest badge, lanyard ID and pendant are
+optional costume details; see `characters/linxira/v2/IMAGE-REGISTER.md` for
+image numbering, per-image mark status and pending clean slots (V2-17 main view,
+V2-18 ID photo, V2-19 Live2D base).
+
 ## Evidence of Use
 
 Rights in these marks are claimed through public use, not registration.

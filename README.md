@@ -15,7 +15,7 @@ Redistribution bundled with unmodified Linxira OS images or unmodified Linxira
 packages is permitted, provided the copyright and trademark notices are
 retained. See [`TRADEMARKS.md`](TRADEMARKS.md) for the full policy.
 
-The single official character/persona is **Linxira (林曦冉)**, shared by Linxira OS, Zeta, and the Linxira model family: see [`characters/linxira.md`](characters/linxira.md).
+The single official character/persona is **Linxira (林曦冉)**, shared by Linxira OS, Zeta, and the Linxira model family: see [`characters/linxira.md`](characters/linxira.md). Current V2 character artwork is governed by the project-private [`characters/linxira/LICENSE.md`](characters/linxira/LICENSE.md); brand marks and product identifiers remain under [`TRADEMARKS.md`](TRADEMARKS.md). The clean, no-logo character sheet `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg` is the primary promotional image; logos and product identifiers are separate layout layers and are not required on the character appearance.
 
 ## Brand Colors
 
@@ -132,11 +132,17 @@ Source files live in `assets/logo/`, kept in sync with the site's
 
 ## Character Overlay Marks
 
-Character artwork carries two official marks as costume details. AI-generated
-logos are provisional placeholders and must be redrawn or replaced with these
-assets (`assets/character/marks/`; matching 1024×1024 transparent PNGs are
-provided for tracing and compositing, with the SVG as the authoritative
-geometry):
+Character artwork may carry official marks as **optional costume details**;
+they are not required on every image and are not part of the character
+appearance grant. The clean, no-logo character sheet
+(`characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`) is the
+primary promotional image; brand logos and product identifiers are separate
+layout layers governed by `TRADEMARKS.md`. Some V2 images still contain a hair
+clip, chest badge or lanyard ID — see the per-image audit in
+`characters/linxira.md`. When marks are included, AI-generated logos are
+provisional placeholders and must be redrawn or replaced with these assets
+(`assets/character/marks/`; matching 1024×1024 transparent PNGs are provided
+for tracing and compositing, with the SVG as the authoritative geometry):
 
 - **Hair clip — Origin Frame:** `origin-frame-on-dark.svg` (light `#E9EFF0`
   frame on teal hair/dark clips) or `origin-frame-on-light.svg` (deep ink
@@ -190,7 +196,7 @@ Linxira OS 官方美术资源仓库。包含品牌 Logo、壁纸、图标及欢�
 允许在未修改的 Linxira OS 镜像或未修改的 Linxira 软件包中随附分发，但必须保留
 版权和商标声明。完整政策见 [`TRADEMARKS.md`](TRADEMARKS.md)。
 
-官方唯一拟人角色为 **林曦冉（Linxira）**，由 Linxira OS、Zeta 与 Linxira 模型家族共用：见 [`characters/linxira.md`](characters/linxira.md)。
+官方唯一拟人角色为 **林曦冉（Linxira）**，由 Linxira OS、Zeta 与 Linxira 模型家族共用：见 [`characters/linxira.md`](characters/linxira.md)。当前 V2 角色美术遵循项目私有的 [`characters/linxira/LICENSE.md`](characters/linxira/LICENSE.md)；品牌标识与产品标识仍按 [`TRADEMARKS.md`](TRADEMARKS.md) 管理。不带 Logo 的干净人设图 `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg` 是主宣传图；Logo 与产品标识属于独立版面层，不要求在角色样貌上出现。
 
 ### 品牌色
 
@@ -304,7 +310,11 @@ Zeta 是 Linxira 旗下终端编码代理。其 LZ 双字母标识（L = Linxira
 
 ### 角色标识叠加素材
 
-角色立绘上的两处官方标识统一使用 `assets/character/marks/` 下的资产；AI 生成图中的发夹与挂件标识只是临时占位，必须按官方几何手工描改或用透明 PNG 叠加（SVG 为几何与色值的唯一真源）：
+角色图上的发夹、胸牌等标识是**可选服装细节**，不要求每张图出现，也不是角色样貌许可的成立条件。
+不带 Logo 的干净人设图（`characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`）是主宣传图；
+品牌 Logo 与产品标识属于独立版面层，按 `TRADEMARKS.md` 管理。部分 V2 图像仍带发夹、胸牌或挂绳工牌，
+逐图核对见 `characters/linxira.md`。出现标识时统一使用 `assets/character/marks/` 下的官方资产；
+AI 生成图中的发夹与挂件标识只是临时占位，必须按官方几何手工描改或用透明 PNG 叠加（SVG 为几何与色值的唯一真源）：
 
 - **发卡 — Origin Frame**：深色头发/深色发卡用 `origin-frame-on-dark.svg`（浅框 `#E9EFF0`）；浅色徽章/底面用 `origin-frame-on-light.svg`（深墨框 `#0E1417`）；原点角 `#20B8B0`、测量端点 `#F36F5D`。
 - **胸前挂件/徽章 — Zeta LZ**：`zeta-lz-pendant.svg`（圆角深墨底 `#0E1417`、亮青绿 LZ `#2AC9C1`、珊瑚光标 `#F36F5D`）。

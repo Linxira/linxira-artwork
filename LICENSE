@@ -5,6 +5,15 @@ This file covers the artwork and brand assets in this repository unless a file
 or directory contains a different license notice. It does not relicense
 third-party software, fonts, or upstream material.
 
+Asset layers:
+- Brand marks, logos, icons, wallpapers, system branding: `TRADEMARKS.md` (all
+  rights reserved; limited unmodified distribution).
+- Current Linxira character artwork (`characters/linxira/v2/` and the clean
+  primary promotional sheet): `characters/linxira/LICENSE.md` (project-private
+  character artwork policy; noncommercial fan use allowed with conditions).
+- Retired V1 drafts (`characters/linxira/archive/v1-deprecated/`): CC BY-NC-SA
+  4.0 as stated in that directory's `LICENSE.txt`.
+
 Permission to redistribute unmodified assets is granted only when they are
 included in an unmodified Linxira OS image or unmodified Linxira package, with
 the copyright and trademark notices preserved. No permission is granted to use
