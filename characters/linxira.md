@@ -40,9 +40,10 @@
 - **画风**：现代亮丽日系插画，柔和体积与通透高光，非赛璐璐平涂；浅色干净背景。
 - **视觉气质参考（用户 2026-12-26 给出，不等于人格设定）**：娇 4 / 傲 3 / 邪恶 2 / 欢愉 1；对应暖桃色发与奶白外套、深墨高领/狼尾层次、少量珊瑚信号点与轻盈动态。
 - **上线位置**：V2 当前稿 6 张主图已发布于官网角色档案页，源文件存于 `Linxira-OS.github.io/public/assets/characters/linxira/` 与本仓 `characters/linxira/v2/`。细节仍会在后续的 AI 重绘以及数位屏手绘描改中解决。
-- **主宣传与主力人设图**：当前使用不带 Logo、发夹、胸牌与挂绳工牌的干净人设三视图 V2-08 `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`（官网 `/assets/characters/linxira/extras/linxira-turnaround-longhair-v2.webp`）；后续补入无 Logo 单张主视图 **V2-17** 后替换角色页主图槽位。Logo 与产品标识属于独立版面层，按需单独叠加，不要求烘焙进角色样貌图。
+- **主宣传与主力人设图**：主宣传组合为干净无 Logo 的 **V2-17 主视图** `characters/linxira/v2/linxira-main-clean-v2.png`（官网 `/assets/characters/linxira/linxira-main-clean-v2.webp`，角色档案页顶部主图 / 首页卡片）与 **V2-08 干净人设三视图** `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`（官网 `/assets/characters/linxira/extras/linxira-turnaround-longhair-v2.webp`）。Logo 与产品标识属于独立版面层，按需单独叠加，不要求烘焙进角色样貌图。
+- **标准证件照**：无 Logo 干净版 **V2-18** `characters/linxira/v2/linxira-id-photo-clean-v2.png`（官网 `/assets/characters/linxira/linxira-id-photo-clean-v2.webp`），用于角色档案页 `01 标准证件页`。
 - **额外展示与 Live2D 底稿**：`characters/linxira/v2/extras/` 保存额外场景（办公室工作站、服务器机房、户外乡野、茶点房）、独立长狼尾三视图、Q版三视图、服装造型总览，以及两张透明背景全身底稿（原始 PNG，用于后续 Live2D 图层拆分）；官网额外展示页为 `/zh/characters/linxira/extras/`（英文 `/en/...`）。动态主视觉为 `characters/linxira/v2/linxira-keyvisual-v2.jpg`。
-- **默认公开展示规则**：官网首页卡片、角色档案页、额外展示页与品牌资产文档只展示无 Logo 干净版（V2-08、V2-09、V2-10、V2-13～V2-16）；带发夹/胸牌/挂绳工牌的 V2-01～V2-07、V2-11、V2-12 仅保留在美术源仓，不在官网公开页面展示。待补的无 Logo 版本使用编号槽位占位：**V2-17 主视图**、**V2-18 标准证件照**、**V2-19 Live2D 主底稿**；完整编号见 [`v2/IMAGE-REGISTER.md`](v2/IMAGE-REGISTER.md)。
+- **默认公开展示规则**：官网首页卡片、角色档案页、额外展示页与品牌资产文档只展示无 Logo 干净版（V2-08、V2-09、V2-10、V2-13～V2-18）；带发夹/胸牌/挂绳工牌的 V2-01～V2-07、V2-11、V2-12 仅保留在美术源仓，不在官网公开页面展示。待补的无 Logo 版本仅剩 **V2-19 Live2D 主底稿**，使用编号槽位占位；完整编号见 [`v2/IMAGE-REGISTER.md`](v2/IMAGE-REGISTER.md)。
 - 成图中的中文标签、色卡文字与品牌标识均由后期手动排版/按需叠加，不由模型生成；品牌标识是可选细节，不要求每张图都出现。
 
 #### V2 图像标识逐图核对（人工检查，编号见 [`v2/IMAGE-REGISTER.md`](v2/IMAGE-REGISTER.md)）
@@ -51,9 +52,9 @@
 
 | 编号 | 图像文件 | 发夹（Origin Frame 样式） | 胸前方形徽章/胸牌 | 挂绳工牌 | 公开状态 |
 |---|---|---|---|---|---|
-| V2-01 | `v2/linxira-fullbody-v2.jpeg` | 有 | 有 | 无 | 非公开（待 V2-17） |
+| V2-01 | `v2/linxira-fullbody-v2.jpeg` | 有 | 有 | 无 | 非公开（已由 V2-17 替代） |
 | V2-02 | `v2/linxira-fullbody-techwear-v2.jpeg` | 有 | 有 | 无 | 非公开 |
-| V2-03 | `v2/linxira-id-photo-v2.jpeg` | 有 | 有 | 无 | 非公开（待 V2-18） |
+| V2-03 | `v2/linxira-id-photo-v2.jpeg` | 有 | 有 | 无 | 非公开（已由 V2-18 替代） |
 | V2-04 | `v2/linxira-keyvisual-v2.jpg` | 有 | 有 | 有（空白挂绳卡） | 非公开 |
 | V2-05 | `v2/linxira-scene-origin-field-v2.jpeg` | 有 | 有 | 无 | 非公开 |
 | V2-06 | `v2/linxira-scene-zeta-workstation-v2.jpeg` | 有 | 有 | 无 | 非公开 |
@@ -67,8 +68,8 @@
 | V2-14 | `v2/extras/linxira-scene-server-room-v2.jpg` | 无 | 无 | 无 | **公开 · 干净版** |
 | V2-15 | `v2/extras/linxira-scene-countryside-v2.jpg` | 无 | 无 | 无 | **公开 · 干净版** |
 | V2-16 | `v2/extras/linxira-scene-tea-room-v2.jpg` | 无 | 无 | 无 | **公开 · 干净版** |
-| V2-17 | 待补：单张无 Logo 主视图 | — | — | — | **待补 · 公共槽位占位** |
-| V2-18 | 待补：无 Logo 标准证件照 | — | — | — | **待补 · 公共槽位占位** |
+| V2-17 | `v2/linxira-main-clean-v2.png` | 无 | 无 | 无 | **公开 · 干净主视图** |
+| V2-18 | `v2/linxira-id-photo-clean-v2.png` | 无 | 无 | 无 | **公开 · 干净标准证件照** |
 | V2-19 | 待补：无 Logo Live2D 主底稿 | — | — | — | **待补 · 公共槽位占位** |
 
 ### V1 废稿存档与许可（CC BY-NC-SA 4.0）
@@ -134,6 +135,6 @@
 
 **Personality:** not preset for now. No specific personality, tone, or persona traits are assumed; they will be defined by the intrinsic character of a future fine-tuned or fully trained model. Only the functional role is fixed: personification of Linxira OS™, the Zeta™ coding agent, and the Linxira model family. The character will have two body forms — **Q-version (chibi)** and **full form** — sharing the approved direction above; final proportions, hairstyle, and outfit will be locked by the manual cleanup artwork.
 
-**Usage:** Current V2 character artwork follows the project-private [`LICENSE.md`](LICENSE.md) (similar in spirit to CC BY-NC-SA 4.0 but not a CC license). Personal non-commercial fan works, references and non-commercial adaptations are allowed with attribution, an indication of changes, and continued non-commercial status; regular platform creator-incentive/traffic-share income for personal non-commercial fan works is not treated as prohibited commercial use but grants no commercial authorization. Commercial use (merchandise/digital sales, paywalls/memberships/paid content, advertising/sponsorship/collaborations/affiliate sales, commercial identity/promotion, paid commissions/distribution, crowdfunding, commercial AI training/datasets, any direct or indirect monetization) requires prior written permission. Brand marks and product identifiers remain under `TRADEMARKS.md` and are not licensed by the character policy; logos are a separate layout layer and are not required on the character appearance. The clean no-logo character sheet `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg` (V2-08) is the current primary promotional image. Public-facing surfaces display clean no-logo artwork only; images with hair clips, chest badges or lanyard IDs stay in the artwork source repository and are not shown on public pages. Numbered placeholders are reserved for pending clean versions: V2-17 main view, V2-18 clean ID photo and V2-19 clean Live2D main base; see `characters/linxira/v2/IMAGE-REGISTER.md` for the full numbered register and per-image audit. Forks must rename the project and change the character and marks; do not register Linxira, 林曦冉, or confusingly similar marks. Every fine-tuned model README must state its upstream model and license (e.g. Apache-2.0 Qwen) and clarify that it is not an upstream official release or collaboration.
+**Usage:** Current V2 character artwork follows the project-private [`LICENSE.md`](LICENSE.md) (similar in spirit to CC BY-NC-SA 4.0 but not a CC license). Personal non-commercial fan works, references and non-commercial adaptations are allowed with attribution, an indication of changes, and continued non-commercial status; regular platform creator-incentive/traffic-share income for personal non-commercial fan works is not treated as prohibited commercial use but grants no commercial authorization. Commercial use (merchandise/digital sales, paywalls/memberships/paid content, advertising/sponsorship/collaborations/affiliate sales, commercial identity/promotion, paid commissions/distribution, crowdfunding, commercial AI training/datasets, any direct or indirect monetization) requires prior written permission. Brand marks and product identifiers remain under `TRADEMARKS.md` and are not licensed by the character policy; logos are a separate layout layer and are not required on the character appearance. The current primary promotional pairing is the clean single-view main image V2-17 (`characters/linxira/v2/linxira-main-clean-v2.png`, website `/assets/characters/linxira/linxira-main-clean-v2.webp`) plus the clean no-logo character sheet V2-08 (`characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`); the clean ID photo V2-18 is `characters/linxira/v2/linxira-id-photo-clean-v2.png`. Public-facing surfaces display clean no-logo artwork only; images with hair clips, chest badges or lanyard IDs stay in the artwork source repository and are not shown on public pages. The only pending clean slot is V2-19 Live2D main base (current V2-10 headphones clean transparent base remains a clean fallback); see `characters/linxira/v2/IMAGE-REGISTER.md` for the full numbered register and per-image audit. Forks must rename the project and change the character and marks; do not register Linxira, 林曦冉, or confusingly similar marks. Every fine-tuned model README must state its upstream model and license (e.g. Apache-2.0 Qwen) and clarify that it is not an upstream official release or collaboration.
 
 **Copyright and unregistered marks:** © 2026 Linxira OS Project. Linxira™, 林曦冉, the Linxira character/persona, and the Linxira model family are unregistered trademarks and brand assets claimed through use; no registration is asserted. See [`../TRADEMARKS.md`](../TRADEMARKS.md).

@@ -15,7 +15,7 @@ Redistribution bundled with unmodified Linxira OS images or unmodified Linxira
 packages is permitted, provided the copyright and trademark notices are
 retained. See [`TRADEMARKS.md`](TRADEMARKS.md) for the full policy.
 
-The single official character/persona is **Linxira (林曦冉)**, shared by Linxira OS, Zeta, and the Linxira model family: see [`characters/linxira.md`](characters/linxira.md). Current V2 character artwork is governed by the project-private [`characters/linxira/LICENSE.md`](characters/linxira/LICENSE.md); brand marks and product identifiers remain under [`TRADEMARKS.md`](TRADEMARKS.md). The clean, no-logo character sheet `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg` is the primary promotional image; logos and product identifiers are separate layout layers and are not required on the character appearance.
+The single official character/persona is **Linxira (林曦冉)**, shared by Linxira OS, Zeta, and the Linxira model family: see [`characters/linxira.md`](characters/linxira.md). Current V2 character artwork is governed by the project-private [`characters/linxira/LICENSE.md`](characters/linxira/LICENSE.md); brand marks and product identifiers remain under [`TRADEMARKS.md`](TRADEMARKS.md). The clean primary promotional pairing is the single-view main image `characters/linxira/v2/linxira-main-clean-v2.png` (V2-17) plus the clean character sheet `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg` (V2-08); the clean ID photo is `characters/linxira/v2/linxira-id-photo-clean-v2.png` (V2-18). Logos and product identifiers are separate layout layers and are not required on the character appearance; public pages show clean no-logo artwork only.
 
 ## Brand Colors
 
@@ -196,7 +196,7 @@ Linxira OS 官方美术资源仓库。包含品牌 Logo、壁纸、图标及欢�
 允许在未修改的 Linxira OS 镜像或未修改的 Linxira 软件包中随附分发，但必须保留
 版权和商标声明。完整政策见 [`TRADEMARKS.md`](TRADEMARKS.md)。
 
-官方唯一拟人角色为 **林曦冉（Linxira）**，由 Linxira OS、Zeta 与 Linxira 模型家族共用：见 [`characters/linxira.md`](characters/linxira.md)。当前 V2 角色美术遵循项目私有的 [`characters/linxira/LICENSE.md`](characters/linxira/LICENSE.md)；品牌标识与产品标识仍按 [`TRADEMARKS.md`](TRADEMARKS.md) 管理。不带 Logo 的干净人设图 `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg` 是主宣传图；Logo 与产品标识属于独立版面层，不要求在角色样貌上出现。
+官方唯一拟人角色为 **林曦冉（Linxira）**，由 Linxira OS、Zeta 与 Linxira 模型家族共用：见 [`characters/linxira.md`](characters/linxira.md)。当前 V2 角色美术遵循项目私有的 [`characters/linxira/LICENSE.md`](characters/linxira/LICENSE.md)；品牌标识与产品标识仍按 [`TRADEMARKS.md`](TRADEMARKS.md) 管理。主宣传组合为无 Logo 单张主视图 `characters/linxira/v2/linxira-main-clean-v2.png`（V2-17）与干净人设三视图 `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`（V2-08）；无 Logo 标准证件照为 `characters/linxira/v2/linxira-id-photo-clean-v2.png`（V2-18）。Logo 与产品标识属于独立版面层，不要求在角色样貌上出现；公开页面只展示无 Logo 干净版。
 
 ### 品牌色
 

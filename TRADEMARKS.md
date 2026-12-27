@@ -24,16 +24,17 @@ noncommercial fan-use policy. Brand marks, logos, wordmarks, icons, wallpapers,
 system branding and product identifiers remain governed by this file and are
 **not** licensed by the character artwork policy.
 
-The clean, no-logo character sheet
-(`characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`, V2-08) is the
-primary promotional image. Public-facing pages show clean no-logo artwork only;
-marked source images stay in the source repository. Logos and product
-identifiers are separate layout layers: they are not required to appear on the
-character appearance, and logo placement inside artwork is not a condition of
-the character-artwork grant. Hair clip, chest badge, lanyard ID and pendant are
-optional costume details; see `characters/linxira/v2/IMAGE-REGISTER.md` for
-image numbering, per-image mark status and pending clean slots (V2-17 main view,
-V2-18 ID photo, V2-19 Live2D base).
+The clean primary promotional assets are the single-view main image V2-17
+(`characters/linxira/v2/linxira-main-clean-v2.png`) and the clean character
+sheet V2-08 (`characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`);
+the clean ID photo V2-18 is `characters/linxira/v2/linxira-id-photo-clean-v2.png`.
+Public-facing pages show clean no-logo artwork only; marked source images stay
+in the source repository. Logos and product identifiers are separate layout
+layers: they are not required to appear on the character appearance, and logo
+placement inside artwork is not a condition of the character-artwork grant.
+Hair clip, chest badge, lanyard ID and pendant are optional costume details;
+see `characters/linxira/v2/IMAGE-REGISTER.md` for image numbering, per-image
+mark status and the pending V2-19 Live2D main-base slot.
 
 ## Evidence of Use
 

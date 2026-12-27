@@ -33,19 +33,20 @@ promotional image rule.
   stay in the artwork source repository as internal source files and must not be
   shown on public pages by default. The numbered image register is
   `characters/linxira/v2/IMAGE-REGISTER.md`.
-- The current official **primary promotional image / 当前主宣传与主力人设图** is
-  the clean, no-logo character sheet:
-  - Artwork repo: `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg` (V2-08)
-  - Website: `/assets/characters/linxira/extras/linxira-turnaround-longhair-v2.webp`
-- **Pending clean slots / 待补干净版槽位:** numbered placeholders are reserved
-  for images the Project plans to add later; marked originals are never shown as
-  placeholders:
-  - **V2-17** main view / 主视图（单张无 Logo 主视觉）— character dossier hero slot;
-    replaces the current V2-08 promo on the hero when supplied;
-  - **V2-18** clean ID photo / 无 Logo 标准证件照 — dossier ID-sheet slot;
-  - **V2-19** clean Live2D main base / 无 Logo Live2D 透明底稿 — extra-showcase
-    Live2D main slot (current V2-10 headphones clean transparent base remains
-    available as a clean fallback).
+- The current official **primary promotional pairing / 当前主宣传组合**:
+  - **V2-17 main view / 主视图（干净无 Logo）**:
+    - Artwork repo: `characters/linxira/v2/linxira-main-clean-v2.png`
+    - Website: `/assets/characters/linxira/linxira-main-clean-v2.webp`
+  - **V2-08 clean character sheet / 干净人设三视图**:
+    - Artwork repo: `characters/linxira/v2/extras/linxira-turnaround-longhair-v2.jpg`
+    - Website: `/assets/characters/linxira/extras/linxira-turnaround-longhair-v2.webp`
+- **V2-18 clean ID photo / 无 Logo 标准证件照**: `characters/linxira/v2/linxira-id-photo-clean-v2.png`
+  (website: `/assets/characters/linxira/linxira-id-photo-clean-v2.webp`).
+- **Pending clean slot / 待补干净版槽位:** numbered placeholder remains only for
+  **V2-19** clean Live2D main base / 无 Logo Live2D 透明底稿 — extra-showcase
+  Live2D main slot (current V2-10 headphones clean transparent base remains
+  available as a clean fallback). Marked originals are never shown as
+  placeholders.
 - The clean sheet contains **no baked-in logo, wordmark, hair clip, chest badge,
   lanyard ID or other brand/product identifier**. Official promotion and
   character-page placement lead with clean artwork; logos and product
