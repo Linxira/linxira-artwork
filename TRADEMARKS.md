@@ -48,17 +48,31 @@ identity. For approved forks, redistributors, translations, events, or other
 uses, request written permission from the Linxira OS maintainers through the
 official organization: <https://github.com/Linxira>.
 
-## Deprecated Draft Artwork
+## Retired / Deprecated Draft Artwork
 
-Deprecated character/artwork drafts that the Linxira OS Project explicitly marks
-as deprecated and archives (for example, `characters/linxira/archive/v1-deprecated/`)
-are licensed under **CC BY-NC-SA 4.0** with the notice and attribution in that
-archive's `LICENSE.txt`; the V1 archive is mirrored on the official website.
-That licence applies only to the artwork copyright the Project can claim and
-does not license or waive the Linxira names, logos, or trademarks in this
-policy. Official, in-use artwork and all brand marks remain under the terms
-above. CC BY-NC-SA 4.0 is irrevocable once published; do not mark an artwork
-as a deprecated draft unless it is permanently retired from official use.
+When the Linxira OS Project permanently retires a character or artwork draft and
+archives it, the chosen licence is recorded in that archive's `LICENSE.txt`.
+Retired drafts are **not** automatically placed under a Creative Commons
+licence; the project decides case by case.
+
+The V1 Linxira drafts (old teal twin-tail art) are archived in
+`characters/linxira/archive/v1-deprecated/` under **CC BY-NC-SA 4.0**, with the
+notice and attribution in that archive's `LICENSE.txt`, and are mirrored on the
+official website archive. That licence applies only to the artwork copyright
+the Project can claim and does not license or waive the Linxira names, logos, or
+trademarks in this policy. Official, in-use artwork and all brand marks remain
+under the terms above. Commercial use requires prior written permission;
+regular platform creator-incentive/traffic-share income for personal
+non-commercial fan works is not treated as prohibited commercial use but grants
+no commercial authorization. The archive's `LICENSE.txt` records the full
+commercial-use interpretation.
+
+Future retired drafts (for example, if V2 is replaced by a substantially
+redesigned version) may remain under project-owned terms with a separate
+non-commercial fan-work policy instead of a CC licence. CC licences are
+irrevocable once published; do not mark an artwork as retired under CC unless it
+is permanently withdrawn from official use and the project has accepted that
+irrevocability.
 
 ## Third-Party Rights
 

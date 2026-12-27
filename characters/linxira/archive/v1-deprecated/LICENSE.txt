@@ -1,4 +1,4 @@
-# V1 deprecated draft artwork — license notice
+# V1 deprecated draft artwork — license notice / 许可说明
 
 Copyright (c) 2026 Linxira OS Project.
 
@@ -8,19 +8,71 @@ license (CC BY-NC-SA 4.0):
 
 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
-## Attribution
+本目录中的 6 张 V1 角色废稿图像采用 **CC BY-NC-SA 4.0（署名—非商业—相同方式共享 4.0 国际）** 许可：
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+## Attribution / 署名
 
 "Linxira (林曦冉) — V1 deprecated draft artwork" by Linxira OS Project.
 Generated with Nano Banana 3 and subsequently adjusted; archived as deprecated
 V1 drafts and superseded by the V2 artwork.
 
-## Scope
+“Linxira（林曦冉）— V1 废稿”由 Linxira OS Project 创作，使用 Nano Banana 3 生成并整理，作为 V1 废稿归档，已被 V2 当前稿取代。
+
+## Scope / 范围
 
 This license applies only to the artwork files in this directory and the
 copyright the Linxira OS Project can claim in them. It does **not** license the
 Linxira, Linxira OS, Origin Frame, Zeta, Zeta LZ or 林曦冉 names, logos, or
 trademarks, which remain governed by `TRADEMARKS.md`. Use of the artwork must
 not imply official endorsement by the Linxira OS Project.
+
+本许可仅覆盖本目录插画文件及 Linxira OS Project 可主张的著作权，不包含 Linxira、Linxira OS、Origin Frame、Zeta、Zeta LZ 或林曦冉名称、Logo 与商标；这些标识仍按 `TRADEMARKS.md` 处理。使用不得暗示 Linxira OS Project 官方背书。
+
+## Commercial-use interpretation / 商业使用认定与补充说明
+
+This section records the Linxira OS Project's interpretation and additional
+permission for the NonCommercial condition of CC BY-NC-SA 4.0 for this V1
+archive; it does not replace the license text above.
+
+1. **No commercial authorization / 无商业授权：** The Linxira OS Project has not
+   granted any official or unofficial commercial authorization for the V1
+   deprecated draft artwork. / 对 V1 废稿，Linxira OS Project 从未授予任何官方或非官方商业性质授权。
+
+2. **Platform regular creator revenue / 平台常规收益：** When an ordinary creator
+   makes personal non-commercial fan works, revenue obtained through a
+   platform's regular creator incentive program, personal incentive program, or
+   traffic/ad revenue-sharing program is **not** treated by the Linxira OS
+   Project as prohibited commercial use under this notice. That does not
+   constitute authorization for commercial use and must not be used for
+   merchandise sales, brand collaborations, paid content, affiliate/带货 sales,
+   or other direct or indirect monetization.
+   普通创作者在个人非商业二创场景下，参与平台常规创作激励计划、个人激励计划、流量分成等获得的平台常规收益，Linxira OS Project 不将其视为本说明所禁止的商业化使用；但上述情形不构成对商业使用的授权，不得借此进行商品销售、品牌联名、广告推广、付费内容、带货变现或其他直接或间接获利行为。
+
+3. **Commercial use requiring written permission / 需书面许可的商业行为：**
+   Without prior written permission from the Linxira OS Project, the following
+   are commercial uses: selling or bundling the artwork or derivatives as
+   merchandise, digital goods, paid assets, paid apps, or games; paywalls,
+   memberships, subscriptions, or paid content; advertising, sponsorships,
+   brand collaborations, affiliate/带货 promotion, or paid promotion; use as a
+   commercial product identity, commercial promotion, crowdfunding, or any other
+   direct or indirect monetization; and other uses primarily intended for or
+   directed toward commercial advantage or monetary compensation.
+   未经 Linxira OS Project 事先书面许可，以下行为属于商业使用：销售或随商品/周边/数字商品/付费素材/付费应用或游戏分发；付费墙、会员、订阅或付费内容；广告投放、品牌赞助、联名、带货、返佣或付费推广；作为商业产品标识、商业宣传、众筹展示；以及其他直接或间接获利或主要指向商业利益/金钱报酬的行为。
+
+4. **Non-commercial sharing and adaptations / 非商业分享与改编：** Non-commercial
+   copying, sharing, and adaptations are allowed only with attribution to the
+   Linxira OS Project, a link to CC BY-NC-SA 4.0, an indication of changes, and
+   distribution of adaptations under the same license. No additional legal or
+   technological restrictions may be applied, and official endorsement must not
+   be implied.
+   非商业复制、分享与改编须署名 Linxira OS Project、注明许可及是否修改，改编作品须以相同许可分发；不得附加额外法律或技术限制，不得暗示官方背书。
+
+5. **Enforcement and interpretation / 维权与解释：** Infringing or commercial use
+   must stop immediately; the Linxira OS Project reserves all rights to pursue
+   legal liability and to interpret this notice. The CC BY-NC-SA 4.0 legal code
+   controls over any conflict with this summary.
+   有侵权或商业化使用的账号/主体应立即停止；Linxira OS Project 保留追究法律责任及解释本说明的权利。本说明与 CC BY-NC-SA 4.0 许可文本不一致时，以许可文本为准。
 
 Commercial use, merchandise, official endorsement, or use of the Linxira marks
 requires written permission from the Linxira OS Project.
