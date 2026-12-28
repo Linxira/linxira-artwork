@@ -26,6 +26,13 @@
 | V2-16 | `v2/extras/linxira-scene-tea-room-v2.jpg` | 茶点房场景 | 无 | 无 | 无 | **公开 · 干净版** |
 | V2-17 | `v2/linxira-main-clean-v2.png` | 主视图（单张无 Logo 主视觉） | 无 | 无 | 无 | **公开 · 干净版 · 角色页顶部主图** |
 | V2-18 | `v2/linxira-id-photo-clean-v2.png` | 标准证件照（无 Logo 干净版） | 无 | 无 | 无 | **公开 · 干净版 · 01 标准证件页** |
+| V2-20 | `v2/card/card-background.jpg` | 3D 闪卡背景层（空白全息框） | 无 | 无 | 无 | 已归档 · 页面暂隐藏（2026-12-28） |
+| V2-21 | `v2/card/card-character.png` | 3D 闪卡角色透明立绘层 | 无 | 无 | 无 | 已归档 · 页面暂隐藏（2026-12-28） |
+| V2-22 | `v2/card/card-ring.png` | 3D 闪卡全息环透明叠加层 | 无 | 无 | 无 | 已归档 · 页面暂隐藏（2026-12-28） |
+| V2-23 | `v2/card/card-corners.png` | 3D 闪卡四角碎片透明叠加层 | 无 | 无 | 无 | 已归档 · 页面暂隐藏（2026-12-28） |
+| V2-24 | `v2/extras/linxira-scene-observation-deck-clean-v2.jpg` | 干净观测台场景 | 无 | 无 | 无 | 干净插画（源仓） |
+| V2-25 | `v2/extras/linxira-chibi-room-clean-v2.jpg` | 干净 Q版室内场景 | 无 | 无 | 无 | 干净插画（源仓） |
+| V2-26 | `v2/card/card-flat.jpg` | 完整平面闪卡图（无 Logo 干净版） | 无 | 无 | 无 | 干净插画（源仓） |
 
 ## 待补干净版槽位（编号预留）
 

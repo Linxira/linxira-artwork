@@ -44,6 +44,7 @@
 - **标准证件照**：无 Logo 干净版 **V2-18** `characters/linxira/v2/linxira-id-photo-clean-v2.png`（官网 `/assets/characters/linxira/linxira-id-photo-clean-v2.webp`），用于角色档案页 `01 标准证件页`。
 - **额外展示与 Live2D 底稿**：`characters/linxira/v2/extras/` 保存额外场景（办公室工作站、服务器机房、户外乡野、茶点房）、独立长狼尾三视图、Q版三视图、服装造型总览，以及两张透明背景全身底稿（原始 PNG，用于后续 Live2D 图层拆分）；官网额外展示页为 `/zh/characters/linxira/extras/`（英文 `/en/...`）。动态主视觉为 `characters/linxira/v2/linxira-keyvisual-v2.jpg`。
 - **默认公开展示规则**：官网首页卡片、角色档案页、额外展示页与品牌资产文档只展示无 Logo 干净版（V2-08、V2-09、V2-10、V2-13～V2-18）；带发夹/胸牌/挂绳工牌的 V2-01～V2-07、V2-11、V2-12 仅保留在美术源仓，不在官网公开页面展示。待补的无 Logo 版本仅剩 **V2-19 Live2D 主底稿**，使用编号槽位占位；完整编号见 [`v2/IMAGE-REGISTER.md`](v2/IMAGE-REGISTER.md)。
+- **3D 闪卡与新增干净插画**：`characters/linxira/v2/card/` 保存 3D 闪卡素材（`card-background.jpg` 空白全息框背景、`card-character.png` 角色透明立绘、`card-ring.png` 全息环、`card-corners.png` 四角碎片，均无 Logo/发夹/胸牌/工牌；另有完整平面图 `card-flat.jpg`）；官网组件 `HoloCard.astro` 与素材已保留，角色档案页暂隐藏该布局（2026-12-28，后续再完善）。另有 2 张干净插画源图：`extras/linxira-scene-observation-deck-clean-v2.jpg`、`extras/linxira-chibi-room-clean-v2.jpg`（编号 V2-24～V2-25）。
 - 成图中的中文标签、色卡文字与品牌标识均由后期手动排版/按需叠加，不由模型生成；品牌标识是可选细节，不要求每张图都出现。
 
 #### V2 图像标识逐图核对（人工检查，编号见 [`v2/IMAGE-REGISTER.md`](v2/IMAGE-REGISTER.md)）
