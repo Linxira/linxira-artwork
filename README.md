@@ -1,6 +1,6 @@
 # linxira-artwork
 
-Official artwork repository for Linxira OS. Contains brand logos, wallpapers, icons, and welcome banners.
+Official artwork repository for Linxira. Contains brand logos, wallpapers, icons, and welcome banners.
 
 ## Copyright and Trademarks
 
@@ -185,7 +185,7 @@ COSMIC background config; cosmic-bg's image loader does not decode SVG.
 
 ## 简体中文
 
-Linxira OS 官方美术资源仓库。包含品牌 Logo、壁纸、图标及欢迎横幅。
+Linxira 官方美术资源仓库。包含品牌 Logo、壁纸、图标及欢迎横幅。
 
 ### 版权与商标
 

@@ -1,7 +1,7 @@
 # linxira-artwork · Agent 开发规范
 
 > **档位**:A 档 · 系统源仓(品牌美术资源,带 `VERSION` + `.github/workflows/release.yml`)。
-> **本仓职责**:Linxira OS 官方美术资源(brand / wallpaper / icon / Plymouth 主题 / 欢迎横幅 / ASCII)的唯一来源。
+> **本仓职责**:Linxira 官方美术资源(brand / wallpaper / icon / Plymouth 主题 / 欢迎横幅 / ASCII)的唯一来源。
 > 通用条款见工作区总纲 `f:\Linxira-OS\AGENTS.md`;发布/测试口径见 `linxira-os/docs/RELEASE_STANDARD.md`。本文件只写本仓特有约定。
 
 ## 职责与边界
